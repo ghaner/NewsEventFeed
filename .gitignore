@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+backup/
+*.log
+
+# Actions 运行期生成的抓取标记与临时增量，不入库
+data/*/.last_fetch
+data/*/incoming.jsonl
+
+# Pages 打包临时目录
+_site/

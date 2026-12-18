@@ -1,0 +1,20 @@
+{
+  "ua": "Mozilla/5.0 (compatible; news-event-feed/1.0)",
+  "timeout": 40,
+  "sources": [
+    {
+      "name": "merck-moderna-interpath-005",
+      "parser": "event_json",
+      "fetch": "file",
+      "url": "data/merck-moderna-interpath-005/event.json",
+      "home_url": "https://ghaner.github.io/NewsEventFeed/",
+      "feed_url": "https://ghaner.github.io/NewsEventFeed/merck-moderna-interpath-005.xml",
+      "feed_title": "默克&Moderna个体化新抗原疗法intismeran膀胱癌II期 · 事件追踪",
+      "feed_desc": "追踪「默克与Moderna宣布个体化新抗原疗法intismeran autogene联合Keytruda（帕博利珠单抗）的II期INTerpath-005试验达到支持临床项目扩展标准」这一事件的全部进展：试验设计与行政性期中分析口径、管理层与分析师表态、美股盘前与收盘反应、券商与行业解读、A股与港股mRNA概念股联动。每个条目对应时间轴上的一个进展节点，含关键数据与来源链接。来源数据由 GitHub Actions 每小时增量更新。",
+      "ttl": 60,
+      "limit": 0,
+      "order": "desc",
+      "template": "<div><p><b>{label}</b>　<span>{published}</span></p><p>{summary}</p><p><b>关键数据：</b>{facts}</p><p>置信度 {confidence} ｜ 冲突节点：{conflict} ｜ 分类：{category}</p><p><b>来源：</b>{sources_text}</p></div>"
+    }
+  ]
+}

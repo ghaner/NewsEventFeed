@@ -1,0 +1,14 @@
+{
+  "_说明": "新闻事件订阅清单。新增一个事件 = 在此加一条 + 建 data/<slug>/ 数据目录 + 在 src/sources.json 加同名 feed 源。slug 同时是数据目录名与 feed 文件名（<slug>.xml）。",
+  "events": [
+    {
+      "slug": "merck-moderna-interpath-005",
+      "title": "默克与Moderna：intismeran联合Keytruda的II期INTerpath-005达临床项目扩展标准",
+      "keywords": "INTerpath-005,intismeran autogene,intismeran,mRNA-4157,V940,Moderna 膀胱癌疫苗,高危肌层浸润性尿路上皮癌",
+      "since_days": 3,
+      "feed": "merck-moderna-interpath-005.xml",
+      "data_dir": "data/merck-moderna-interpath-005",
+      "started_at": "2026-12"
+    }
+  ]
+}

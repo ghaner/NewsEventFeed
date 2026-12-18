@@ -1,0 +1,798 @@
+{
+  "slug": "merck-moderna-interpath-005",
+  "created_at": "2026-12-18T20:17:29.032036+08:00",
+  "versions": [
+    {
+      "updated_at": "2026-12-18T20:17:29.032043+08:00",
+      "node_count": 4,
+      "conflict_nodes": 0,
+      "article_count": 23
+    }
+  ],
+  "meta": {
+    "title": "默克与Moderna：个体化新抗原疗法intismeran联合Keytruda的II期INTerpath-005达临床项目扩展标准",
+    "event_anchor": {
+      "subject": "默克（Merck/MSD）与Moderna的个体化新抗原疗法intismeran autogene联合Keytruda（帕博利珠单抗）",
+      "keywords": [
+        "INTerpath-005",
+        "intismeran autogene",
+        "mRNA-4157",
+        "V940",
+        "肌层浸润性尿路上皮癌",
+        "MIUC",
+        "Moderna 膀胱癌疫苗",
+        "临床项目扩展标准"
+      ],
+      "start_hint": "2026-12-17"
+    }
+  },
+  "analysis": {
+    "five_w_one_h": {
+      "who": "默克（Merck，美国与加拿大以外称MSD/默沙东，NYSE: MRK）与Moderna（美德纳/莫德纳，NASDAQ: MRNA）；联合开发药物为个体化新抗原疗法intismeran autogene（mRNA-4157/V940），联用默克抗PD-1疗法Keytruda（帕博利珠单抗）",
+      "what": "双方宣布II期INTerpath-005试验在根治性切除术后病理高危肌层浸润性尿路上皮癌（MIUC）辅助治疗中，于预设行政性期中分析达到主要终点无病生存期（DFS）的预设疗效阈值，满足“支持临床项目扩展”的标准。试验将继续推进至最终分析，届时才对DFS做正式统计检验；两家公司未披露任何具体疗效数据。",
+      "when": "2026-12-17T19:45:00+08:00（美东时间12月17日06:45，Business Wire代发新闻稿）；后续行情与解读集中在12月17日美股盘前至12月18日A股/港股时段",
+      "where": "美国新泽西州拉威（Merck总部）与马萨诸塞州剑桥（Moderna总部）联合发布；临床试验为多中心研究（ClinicalTrials.gov NCT06305767）",
+      "why": "intismeran为编码患者肿瘤特有新抗原（报道称最多约34种）的个体化mRNA疗法，与PD-1抑制剂联用旨在激发针对残余肿瘤细胞的特异性T细胞应答；继黑色素瘤III期INTerpath-001取得阳性结果后，需验证能否跨瘤种复制；MIUC根治性切除加围手术期化疗后约半数患者5年内复发，存在明确未满足需求。",
+      "how": "方案预设一次不做正式统计检验的行政性期中分析，唯一目的是决定是否扩大临床开发项目；本次联合疗法跨过DFS的预设期中疗效阈值，试验继续至最终分析；随机辅助队列210例按1:1接受intismeran 1mg每3周一次（最多9次）联合帕博利珠单抗400mg每6周一次（最多9周期），或安慰剂联合帕博利珠单抗，治疗最长约1年；安全性特征与既往联合治疗研究一致，未发现新的安全性信号。"
+    },
+    "stakeholder_voices": [
+      {
+        "role": "默克研究实验室（Merck Research Laboratories）总裁 Dean Y. Li",
+        "stance": "官方表态：结果“另一个令人鼓舞的步骤”，增强扩大临床项目的信心",
+        "summary": "黑色素瘤临床试验结果为庞大的临床开发项目奠定基础；INTerpath-005在膀胱癌的结果增强了评估把项目扩展至更多适应症（包括新瘤种）的信心，并进一步支持intismeran在部分早期癌症中的潜力——术后治疗的目标是预防复发、帮助更多患者更长时间保持无癌状态。",
+        "quote": "Today's announcement from INTerpath-005 in high-risk muscle-invasive urothelial cancer is another encouraging step, giving us increased confidence as we assess opportunities to expand the program into additional indications, including new tumor types, in collaboration with Moderna.",
+        "source": "Merck官方新闻稿 https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+        "confidence": "high"
+      },
+      {
+        "role": "Moderna CEO Stéphane Bancel",
+        "stance": "官方表态：首次在另一瘤种获得令人鼓舞的II期分析",
+        "summary": "这是首次在黑色素瘤以外的瘤种获得令人鼓舞的II期分析结果，支持intismeran联合Keytruda在膀胱癌中的潜力；结果强化了“个体化mRNA疗法可围绕每位患者肿瘤的独特生物学特征来设计”的信念。",
+        "quote": "For the first time in another tumor type, we have an encouraging Phase 2 analysis supporting the potential of intismeran plus KEYTRUDA in bladder cancer.",
+        "source": "Merck官方新闻稿 https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/ ；Moderna官网 https://www.modernatx.com/media-center/blogs/phase-2-intismeran-autogene-keytruda-urothelial-cancer",
+        "confidence": "high"
+      },
+      {
+        "role": "默沙东肿瘤学临床开发负责人 Marjorie Green",
+        "stance": "接受媒体采访：确认这是黑色素瘤之外首个拿到随机化数据的瘤种，提醒仍属首次查看",
+        "summary": "Green表示这是黑色素瘤之外第一个拿到随机化数据的瘤种，但只是中期分析、公司不披露具体结果；并提醒“保持关注，这只是第一次查看，我们需要持续跟踪”。",
+        "quote": "这是黑色素瘤之外我们第一个拿到随机化数据的瘤种，请每个人都保持关注，这只是第一次查看，我们需要持续跟踪。",
+        "source": "每日经济新闻（腾讯新闻转载）https://news.qq.com/rain/a/20261218A0C9CS00 ；21世纪经济报道（腾讯新闻转载）https://news.qq.com/rain/a/20261218A0D1FX00",
+        "confidence": "medium"
+      },
+      {
+        "role": "国内卖方机构（国盛证券、招银国际、中信建投、光大证券、世纪证券等）",
+        "stance": "研报观点：偏正面，强调mRNA肿瘤疫苗机制验证与产业链映射",
+        "summary": "国盛证券认为mRNA肿瘤疫苗已完成从0到1的跨越，国内20余家企业布局且进度最快的石药创新SYS6026、瑞宏迪RGL-270处于II期；招银国际认为低肿瘤负荷的术后辅助治疗可能成为个性化癌症疫苗主要应用场景；中信建投认为行业正朝商业化阶段迈进；光大证券认为“机制验证”有望拉动Biotech融资回暖。",
+        "quote": "mRNA肿瘤疫苗已完成从0到1的行业跨越。",
+        "source": "财联社 https://www.cls.cn/detail/2565565 ；新浪财经 https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-18/doc-inkepahu6144763.shtml ；东方财富 https://finance.eastmoney.com/a/202612183959140014.html",
+        "confidence": "medium"
+      },
+      {
+        "role": "华尔街分析师（花旗、RBC Capital Markets、Barclays、Seeking Alpha 撰稿人）",
+        "stance": "偏谨慎：肯定平台意义但提示未经统计学检验、缺乏数据",
+        "summary": "花旗维持Moderna“卖出”，认为“几乎没有理由对intismeran的临床潜力更乐观”；RBC（默沙东 Sector Perform）称这是该药在黑色素瘤以外潜在有效性的首个证据，但“应克制热情”，指结果未做统计显著性检验、未披露风险比与事件数；Barclays（Moderna 中性）认为涨幅会比出现统计学显著结果时更温和；Seeking Alpha撰稿人维持持有。",
+        "quote": "We see little reason to be more optimistic about intismeran's clinical potential.",
+        "source": "Oninvest（转引 Seeking Alpha）https://en.oninvest.com/article/analysts-dampened-market-enthusiasm-following-news-of-the-success-of-moderna-s-cancer-vaccine",
+        "confidence": "medium"
+      },
+      {
+        "role": "A股相关上市公司（近岸蛋白、石药创新、康希诺、键凯科技等）",
+        "stance": "未回应",
+        "summary": "截至本轮检索，检索到的公开报道中未见上述公司就INTerpath-005结果发布单独公告或官方回应；股价异动主要被媒体归因为mRNA肿瘤疫苗主题催化。",
+        "quote": "",
+        "source": "东方财富研究中心 https://finance.eastmoney.com/a/202612183959140014.html",
+        "confidence": "medium"
+      }
+    ],
+    "social_commentary": [
+      {
+        "platform": "财经媒体与自媒体（微信/微博/门户）",
+        "view": "“mRNA肿瘤疫苗跨瘤种突破”叙事刷屏，情绪偏亢奋",
+        "summary": "大量报道以“暴涨40%”“人类抗癌迎重磅突破”“年内狂涨720%”为标题，把本次公告与8月黑色素瘤III期成功、10月ESMO 42%降复发风险数据串联成“从0到1再到N”的成长故事。",
+        "heat": "高"
+      },
+      {
+        "platform": "投资者社区（雪球/股吧类讨论）",
+        "view": "质疑“无数据却大涨”，区分情绪与基本面",
+        "summary": "不少讨论指出公司未披露任何疗效数字、期中分析不做正式统计检验，“达到扩展标准”只是内部决策门槛而非成功；也有声音提醒A股12月18日多只概念股高开低走、追高风险大。",
+        "heat": "中"
+      },
+      {
+        "platform": "医药行业观察人士",
+        "view": "赛道分化论：平台被验证 ≠ 所有癌种成立",
+        "summary": "行业人士以BioNTech个性化新抗原BNT122在结直肠癌辅助II期因生存数据不平衡终止、BNT113头颈癌后期PFS未达标为对照，认为选对适应症、与PD-1形成有效协同才是关键，MIUC突变负荷低于黑色素瘤仍具挑战。",
+        "heat": "中"
+      }
+    ],
+    "professional_interpretation": [
+      {
+        "expert": "国盛证券（医药研究）",
+        "field": "创新药/mRNA技术",
+        "summary": "认为mRNA肿瘤疫苗已完成从0到1的行业跨越，平台具备研发周期短、抗原设计灵活、无基因组整合风险、平台化制造等优势，可同时激活CD8+与CD4+ T细胞；国内20余家企业布局，进度最快的石药创新SYS6026、瑞宏迪RGL-270处于II期；同时提示产业化瓶颈——单患者制备约6至8周，原材料成本约6万至10万美元、CDMO费用约30万至50万美元。",
+        "viewpoint": "mRNA肿瘤疫苗机制已获验证，国内处于I–II期追赶阶段，上游原料与CDMO有望受益。",
+        "source": "财联社 https://www.cls.cn/detail/2565565 ；21世纪经济报道 https://news.qq.com/rain/a/20261218A0D1FX00",
+        "confidence": "medium"
+      },
+      {
+        "expert": "招银国际",
+        "field": "生物科技投资",
+        "summary": "低肿瘤负荷且有足够免疫建立时间的术后辅助治疗，可能成为个性化新抗原疫苗（PCV）的主要应用场景；随着intismeran获批及RCC、NSCLC、膀胱癌辅助治疗数据读出，PCV辅助治疗市场有望逐步打开；mRNA平台正外溢至mRNA-TCE、in vivo CAR-T（艾伯维21亿美元收购Capstan、礼来24亿美元收购Orna、诺华与艾博生物最高77.75亿美元mRNA-TCE许可）。",
+        "viewpoint": "辅助治疗是PCV最可能兑现的场景，平台价值持续外溢。",
+        "source": "新浪财经《港股概念追踪》https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-18/doc-inkepahu6144763.shtml",
+        "confidence": "medium"
+      },
+      {
+        "expert": "RBC Capital Markets 分析师（据Oninvest转引）",
+        "field": "华尔街卖方研究",
+        "summary": "把本次结果视为支持intismeran技术平台的进一步证据，但明确“克制热情”：这是行政性期中分析，未进行统计显著性检验，也未披露风险比（HR）或复发/死亡事件数，因此对最终疗效的判断仍待成熟。",
+        "viewpoint": "证据方向正面，但远未到确证程度。",
+        "source": "Oninvest https://en.oninvest.com/article/analysts-dampened-market-enthusiasm-following-news-of-the-success-of-moderna-s-cancer-vaccine",
+        "confidence": "medium"
+      },
+      {
+        "expert": "Barclays 分析师 Eliana Merle（据Oninvest转引）",
+        "field": "华尔街卖方研究",
+        "summary": "认为“达到扩展项目所需的疗效阈值”确实进一步支持intismeran在黑色素瘤以外瘤种有效的判断；但由于没有正式统计分析、未披露p值与风险比，股价涨幅会比拿到统计学显著结果时更温和。",
+        "viewpoint": "中性评级，涨幅已反映谨慎定价。",
+        "source": "Oninvest https://en.oninvest.com/article/analysts-dampened-market-enthusiasm-following-news-of-the-success-of-moderna-s-cancer-vaccine",
+        "confidence": "medium"
+      },
+      {
+        "expert": "独立医药分析博客 Prognyx",
+        "field": "临床开发与商业化",
+        "summary": "强调“达到支持项目扩展的标准”是相对内部门槛的“继续”决定，既不是审批也不是披露的临床结果；两家公司未披露疗效与安全性数字、未给注册申报时间表；并提示默克在MIUC已有Keytruda+Padcev围术期方案，intismeran需在已变化的标准治疗格局中证明增量价值。",
+        "viewpoint": "这是一个期权价值的确认，而非终点到达。",
+        "source": "Prognyx https://www.prognyx.com/blog/intismeran-plus-keytruda-clears-phase-2-bar-to-expand-into-bladder-cancer",
+        "confidence": "low"
+      }
+    ],
+    "related_research": [
+      {
+        "topic": "intismeran（mRNA-4157/V940）联合帕博利珠单抗的III期黑色素瘤证据（INTerpath-001）",
+        "finding": "2026年8月19日两家公司宣布III期INTerpath-001在完全切除的IIB–IV期黑色素瘤辅助治疗中达到无复发生存（RFS）与无远处转移生存（DMFS）主要终点，为全球首个III期阳性结果的mRNA肿瘤疗法，Moderna当日收涨176.97%；2026年10月ESMO完整数据显示，与单用帕博利珠单抗相比，联合疗法使复发或死亡风险降低42%、远处转移或死亡风险降低38%（数据提前泄露当日Moderna收跌17.6%）。",
+        "reference": "界面新闻 https://news.qq.com/rain/a/20261218A0CQ2500 ；东方财富 https://finance.eastmoney.com/a/202612183958737550.html ；Oninvest",
+        "year": "2026"
+      },
+      {
+        "topic": "肌层浸润性尿路上皮癌（MIUC）的疾病负担与治疗缺口",
+        "finding": "全球每年新发膀胱癌超过63.5万例，约四分之一确诊时为肌层浸润性；标准治疗为根治性膀胱切除联合围手术期化疗，但约半数患者术后5年内复发。2026年7月美国FDA已批准Keytruda联合Padcev（恩福妥单抗维多汀）用于MIBC围手术期治疗，成为新的强对照；而INTerpath-005对照组为安慰剂+Keytruda，并非Padcev方案。",
+        "reference": "21世纪经济报道 https://news.qq.com/rain/a/20261218A0D1FX00 ；搜狐 https://www.sohu.com/a/1116332208_120988576 ；南方+ https://www.nfnews.com/content/X3Rv7qJv3P.html",
+        "year": "2026"
+      },
+      {
+        "topic": "期中分析的统计学定位（行政性期中分析≠确证性结论）",
+        "finding": "期中分析是在试验完成前按预定计划对累积数据进行的中期评价，可用于提前终止或调整试验；不含正式假设检验、不做α校正的行政性期中分析，只能服务于项目决策，不能作为疗效确证依据。INTerpath-005的最终分析才会按统计分析计划对DFS进行正式检验。",
+        "reference": "健康界《浅析期中分析相关知识点》https://www.cn-healthcare.com/articlewm/20230831/content-1599571.html ；Merck新闻稿",
+        "year": "2023"
+      },
+      {
+        "topic": "个性化肿瘤疫苗赛道的分化：BioNTech同类管线受挫",
+        "finding": "BioNTech与罗氏合作的个性化新抗原疗法BNT122在结直肠癌辅助治疗II期中因数据安全监查委员会发现生存数据不平衡而终止；其固定抗原疫苗BNT113在头颈部肿瘤后期研究中无进展生存期终点未达标。说明mRNA平台验证不等于所有癌种、所有联用方式都成立。",
+        "reference": "搜狐《一人一药癌症疫苗再传好消息!Moderna大涨超20%》https://www.sohu.com/a/1116332208_120988576",
+        "year": "2026"
+      },
+      {
+        "topic": "mRNA癌症疫苗与疗法市场规模",
+        "finding": "Market Research Future口径：2025年全球mRNA癌症疫苗与疗法市场约63.6亿美元，预计2035年增至236.3亿美元；不同报道引用的2026年基数（48.1亿美元，经重估）与复合增速（19.35% vs 14.02%）存在口径差异，属机构预测而非确定值。",
+        "reference": "21世纪经济报道 https://news.qq.com/rain/a/20261218A0D1FX00 ；新浪财经 https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-18/doc-inkepahu6144763.shtml ；东方财富研究中心 https://finance.eastmoney.com/a/202612183959140014.html",
+        "year": "2026"
+      },
+      {
+        "topic": "国内个性化新抗原mRNA疫苗管线进展",
+        "finding": "国盛证券统计国内20余家企业布局肿瘤mRNA疫苗，整体处于I–II期及更早，尚无III期或获批产品：石药创新SYS6026（HPV治疗性疫苗）II期、瑞宏迪RGL-270（国内首个获临床试验默示许可的个性化新抗原mRNA疫苗，NSCLC术后辅助联合自研PD-L1）II期、云顶新耀EVM16（9例中8例诱导新抗原特异性T细胞应答，计划2027H1递交美国IND）I期、康方生物AK154 I期；石药集团KRAS mRNA肿瘤疫苗SYS6085于2026年11月30日获批临床；斯微生物2024年已破产清算。",
+        "reference": "财联社 https://www.cls.cn/detail/2565565 ；搜狐 https://www.sohu.com/a/1116332208_120988576 ；东方财富研究中心 https://finance.eastmoney.com/a/202612183959140014.html",
+        "year": "2026"
+      }
+    ],
+    "impact": {
+      "direct": [
+        "INTerpath-005获准继续推进至最终分析，默克与Moderna将在高危肌层浸润性尿路上皮癌术后辅助治疗继续投入，并评估把INTerpath项目扩展至更多适应症与新瘤种",
+        "这是intismeran首次在黑色素瘤以外瘤种获得II期随机对照积极信号，为跨瘤种开发提供早期依据，但两家公司未披露任何具体疗效数字，最终DFS需在最终分析中正式统计检验",
+        "Moderna美股12月17日盘前一度涨约40%，收涨9.61%至242.05美元，年内累计涨约720%；默克收涨2.70%至137.89美元",
+        "12月18日主题外溢至亚太市场：A股mRNA概念股高开、港股创新药板块偏强，A股多数标的高开低走"
+      ],
+      "indirect": [
+        "mRNA肿瘤疫苗赛道估值锚上移，情绪沿产业链传导至上游原料（mRNA原料酶、PEG衍生物/递送、核苷酸）、抗原预测与测序、中游CRO/CDMO与创新药CXO",
+        "国内20余家布局企业（石药创新、恒瑞医药参股的瑞宏迪、云顶新耀、康方生物、康希诺、沃森生物等）的管线叙事与一级市场融资环境预期改善",
+        "竞争格局提示：BioNTech BNT122结直肠癌II期终止、BNT113未达标说明平台验证≠全瘤种成立；MIUC标准治疗已升级为Keytruda+Padcev，INTerpath-005对照组为安慰剂+Keytruda，增量价值仍待证明"
+      ],
+      "scope": "全球肿瘤治疗领域（膀胱癌/尿路上皮癌术后辅助治疗、个体化mRNA新抗原疗法产业链）；二级市场波及美股MRNA/MRK、港股生物科技板块与A股mRNA疫苗/原料/创新药主题",
+      "a_share": {
+        "sectors": [
+          {
+            "name": "mRNA疫苗/肿瘤疫苗概念",
+            "direction": "利好",
+            "logic": "海外个体化mRNA肿瘤疫苗首次在黑色素瘤以外瘤种取得II期积极信号，强化“mRNA技术从预防走向肿瘤治疗”的叙事，直接催化A股mRNA疫苗、原料与递送概念情绪；传导路径为“技术验证→赛道估值→产业链映射”。",
+            "price_effect": "预期：事件属海外催化，对国内公司业绩无直接增量，短期以情绪面高开为主；12-18已表现为高开走弱、个股分化，弹性集中在原料与直接关联标的（近岸蛋白、石药创新、康希诺）。持续性取决于最终分析数据与国内管线读出。",
+            "observed_move": "2026-12-18收盘：近岸蛋白+6.94%（盘中最高112.61元，一度涨约14%）；石药创新+2.83%；康希诺+1.05%（开盘62.00元后回落至57.53元，振幅8.77%）；键凯科技-1.79%（盘中最高69.03元后回落，振幅13.19%）；沃森生物+0.41%；莱美药业+0.86%。主题内无涨停个股。",
+            "source": "东方财富研究中心 2026-12-18 https://finance.eastmoney.com/a/202612183959140014.html ；2026-12-18收盘行情检索（腾讯自选股行情数据）",
+            "confidence": "medium"
+          },
+          {
+            "name": "创新药（生物科技）",
+            "direction": "中性",
+            "logic": "事件通过港股生物科技指数与创新药ETF情绪外溢至生物科技板块，对A股大市值创新药公司基本面无直接增量，更多体现为估值修复叙事。",
+            "price_effect": "预期：板块情绪温和修复，弹性集中在中小市值主题标的，大市值标的以平盘为主。",
+            "observed_move": "2026-12-18：港股盘中恒生生物科技指数涨2.3%、中证香港创新药指数涨2.43%（截至发稿口径）；A股恒瑞医药+0.11%、复星医药-0.09%、百济神州+0.69%。",
+            "source": "腾讯新闻 2026-12-18 https://news.qq.com/rain/a/20261218A08RH300 ；2026-12-18收盘行情检索",
+            "confidence": "medium"
+          }
+        ],
+        "stocks": [
+          {
+            "code": "688137",
+            "name": "近岸蛋白",
+            "sector": "mRNA疫苗/原料",
+            "direction": "利好",
+            "logic": "mRNA原料酶与蛋白试剂供应商，被市场视为个性化mRNA疫苗上游“卖水人”，是A股该主题弹性最大的原料标的之一。",
+            "price_effect": "已发生：12-18收涨6.94%，盘中最高涨约14%。预期：短期主题龙头地位取决于板块延续性与后续海外数据，高换手（10.57%）下波动放大。",
+            "observed_move": "2026-12-18收盘105.20元，+6.94%；开盘105.11元，最高112.61元，振幅10.18%，成交7.88亿元，换手10.57%",
+            "source": "2026-12-18收盘行情检索；东方财富研究中心 https://finance.eastmoney.com/a/202612183959140014.html",
+            "confidence": "medium"
+          },
+          {
+            "code": "300765",
+            "name": "石药创新",
+            "sector": "mRNA疫苗/肿瘤疫苗",
+            "direction": "利好",
+            "logic": "石药mRNA平台A股上市主体：SYS6026（HPV治疗性mRNA疫苗）处于II期，SYS6085（KRAS mRNA肿瘤疫苗）于2026-11-30获批临床；国盛证券将其列为国内进度最快梯队。",
+            "price_effect": "已发生：+2.83%。预期：管线叙事受益，弹性中等；管线仍处早期，短期无业绩兑现。",
+            "observed_move": "2026-12-18收盘36.65元，+2.83%",
+            "source": "2026-12-18收盘行情检索；东方财富研究中心 https://finance.eastmoney.com/a/202612183959140014.html",
+            "confidence": "medium"
+          },
+          {
+            "code": "688185",
+            "name": "康希诺",
+            "sector": "mRNA疫苗",
+            "direction": "利好",
+            "logic": "与键凯科技签署合作开发协议，共同推进mRNA疫苗用于胶质母细胞瘤（GBM）的临床研究，并依托自研递送系统布局；港股康希诺生物当日涨近4%。",
+            "price_effect": "已发生：A股开盘62.00元（较前收+8.9%）后回落收+1.05%，振幅8.77%。预期：主题联动为主，注意高开低走特征。",
+            "observed_move": "2026-12-18收盘57.53元，+1.05%；开盘62.00元、最高62.00元、最低57.01元，振幅8.77%",
+            "source": "2026-12-18收盘行情检索；腾讯新闻 https://news.qq.com/rain/a/20261218A08RH300",
+            "confidence": "medium"
+          },
+          {
+            "code": "688356",
+            "name": "键凯科技",
+            "sector": "mRNA递送/药用PEG衍生物",
+            "direction": "中性",
+            "logic": "主营药用PEG衍生物，与康希诺合作推进mRNA疫苗（GBM）临床研究，属递送/辅料环节；主题相关但短期业绩贡献有限。",
+            "price_effect": "已发生与主题方向背离：12-18高开66.99元、盘中最高69.03元（一度涨约10.6%）后回落收跌1.79%，振幅13.19%。预期：高波动、资金博弈明显，不宜把日内冲高当月度动量。",
+            "observed_move": "2026-12-18收盘61.28元，-1.79%；最高69.03元，振幅13.19%",
+            "source": "2026-12-18收盘行情检索；财联社 https://www.cls.cn/detail/2565565",
+            "confidence": "medium"
+          },
+          {
+            "code": "300142",
+            "name": "沃森生物",
+            "sector": "疫苗/mRNA平台",
+            "direction": "中性",
+            "logic": "mRNA平台已获呼吸道合胞病毒、带状疱疹预防性mRNA疫苗临床批件，治疗性mRNA药物处于临床前，与肿瘤疫苗主题关联偏弱。",
+            "price_effect": "已发生：+0.41%。预期：题材跟涨属性弱，主要随板块情绪波动。",
+            "observed_move": "2026-12-18收盘9.84元，+0.41%；盘中最高10.30元",
+            "source": "2026-12-18收盘行情检索；财联社 https://www.cls.cn/detail/2565565",
+            "confidence": "medium"
+          },
+          {
+            "code": "600276",
+            "name": "恒瑞医药",
+            "sector": "创新药",
+            "direction": "中性",
+            "logic": "参股公司瑞宏迪的RGL-270是国内首个获临床试验默示许可的个性化新抗原mRNA疫苗，已进入II期（非小细胞肺癌术后辅助联合自研PD-L1）；但mRNA管线占公司体量比例极小。",
+            "price_effect": "已发生：+0.11%。预期：大市值品种对单一海外主题催化不敏感。",
+            "observed_move": "2026-12-18收盘45.60元，+0.11%",
+            "source": "2026-12-18收盘行情检索；搜狐 https://www.sohu.com/a/1116332208_120988576",
+            "confidence": "medium"
+          },
+          {
+            "code": "600196",
+            "name": "复星医药",
+            "sector": "创新药/mRNA",
+            "direction": "中性",
+            "logic": "持有BioNTech相关产品大中华区权益，属mRNA主题远端映射；BioNTech个性化新抗原BNT122在结直肠癌II期终止也提示同类风险。",
+            "price_effect": "已发生：-0.09%。预期：映射弱，情绪驱动为主。",
+            "observed_move": "2026-12-18收盘21.08元，-0.09%",
+            "source": "2026-12-18收盘行情检索；搜狐 https://www.sohu.com/a/1116332208_120988576",
+            "confidence": "medium"
+          }
+        ],
+        "market_note": "整体判断：本事件为海外临床进展，经“技术验证→赛道估值→产业链映射”路径传导至A股，影响集中在12月18日日内情绪，且A股反应明显弱于港股（高开走弱、个股分化、无涨停）。已发生行情为2026-12-18收盘口径（行情检索所得报价，未逐笔与交易所原始文件核对）；板块盘中口径（港股指数）来自媒体发稿时点数据，非收盘。不确定性：本次仅为不做正式统计检验的行政性期中分析、无具体疗效数据，最终分析不及预期将反向修正；MIUC标准治疗已含Keytruda+Padcev，增量价值待证；国内管线多处于I–II期。涨停只证明情绪、不等于业绩兑现，板块内涨停扩散也不必然惠及同板块其他个股。以上为事件影响分析，不构成投资建议。",
+        "limit_up_linkage": {
+          "observed": "未发生",
+          "date": "2026-12-18",
+          "sector": "mRNA疫苗/创新药",
+          "market_context": {
+            "limit_up_count": "检索无果",
+            "limit_down_count": "检索无果",
+            "seal_rate": "检索无果",
+            "promotion_rate": "检索无果",
+            "max_board": "检索无果",
+            "basis": "检索无果",
+            "source": "",
+            "note": "本轮检索未取得2026-12-18全市场涨停/跌停家数、封板率、连板晋级率与最高板数据；仅核查到主题内个股收盘涨跌，无涨停个股。"
+          },
+          "strength": {
+            "level": "弱",
+            "sector_limit_count": "0只（主题内无涨停）",
+            "market_share": "0%",
+            "time_distribution": "未发生涨停",
+            "ladder": "无梯队（无首板、无连板）",
+            "logic_consistency": "驱动逻辑同源（海外INTerpath-005进展→mRNA肿瘤疫苗主题），但未形成涨停联动，仅为情绪面普涨与个股分化"
+          },
+          "leaders": [],
+          "breadth": "主题内个股涨跌互现：近岸蛋白+6.94%、石药创新+2.83%、康希诺+1.05%、莱美药业+0.86%、沃森生物+0.41%等上涨；键凯科技-1.79%、智飞生物-0.65%、华兰生物-0.74%等下跌（12-18收盘口径）",
+          "continuity": "次日持续性尚未验证；当日多只标的高开低走（康希诺开盘+8.9%后收+1.05%，键凯科技盘中+10.6%后收跌1.79%），短线接力意愿一般；隔夜Moderna收盘涨幅较盘前一度涨约40%大幅收窄，外围情绪已降温",
+          "cooling": [
+            "多只相关标的冲高回落、无一封板",
+            "领涨美股Moderna收盘涨幅（+9.61%）远低于盘前一度约40%，情绪高开低走",
+            "国内企业肿瘤mRNA疫苗整体处于I–II期，尚无III期或获批产品，缺乏业绩兑现"
+          ],
+          "note": "弱联动：主题内无涨停、无梯队，不构成板块级涨停联动，仅记录为情绪面脉冲与个股分化。",
+          "basis": "检索",
+          "source": [
+            "https://finance.eastmoney.com/a/202612183959140014.html",
+            "https://news.qq.com/rain/a/20261218A08RH300"
+          ]
+        }
+      }
+    },
+    "source_analysis": [
+      {
+        "source": "Merck官网新闻稿（Business Wire代发）",
+        "type": "官方",
+        "reliability": "高",
+        "first_report": true,
+        "note": "事件一手信源：2026-12-17 06:45（美东）发布，含试验设计、期中分析性质、管理层引语与安全性表述；Moderna官网IR博客与News稿同步发布，中文媒体均据此转述。",
+        "trace": "Merck/Moderna官方新闻稿 → Business Wire/公司官网 → 财联社电报、新华财经、证券时报等中文快讯 → 门户与自媒体二次解读"
+      },
+      {
+        "source": "Moderna 官网 IR Insights 博客与视频（首席开发官 David Berman 解读）",
+        "type": "官方",
+        "reliability": "高",
+        "first_report": true,
+        "note": "与Merck新闻稿同日发布，补充“看好intismeran在突变负荷低于黑色素瘤的瘤种中起效的潜力”等前瞻性表述（含前瞻性声明）。",
+        "trace": "Moderna官网 → 中文媒体引用（“图片来源：Moderna官网”）"
+      },
+      {
+        "source": "财联社电报 / 财联社（cls.cn）",
+        "type": "主流媒体",
+        "reliability": "高",
+        "first_report": false,
+        "note": "中文快讯首发梯队之一，标题与Merck新闻稿高度一致；后续《电报解读》《mRNA癌症疗法迎新突破》提供券商观点与产业链标的梳理。",
+        "trace": "Merck新闻稿 → 财联社12月17日电 → 腾讯新闻/东方财富转载"
+      },
+      {
+        "source": "新华财经/中国金融信息网、证券时报·e公司、界面新闻、每日经济新闻、21世纪经济报道、经济观察网、南方+",
+        "type": "主流媒体",
+        "reliability": "高",
+        "first_report": false,
+        "note": "12月17日晚至18日陆续发布，补充盘前股价（一度+40%）、收盘数据（Moderna 242.05美元/+9.61%）、管理层媒体采访（Marjorie Green）与行业背景；其中21财经、经济观察网、每经均含收盘行情数据。",
+        "trace": "Merck新闻稿 + 美股行情 → 各媒体自采/编译"
+      },
+      {
+        "source": "American Pharmaceutical Review / PharmExec / PharmaSource / Prognyx / Oninvest",
+        "type": "主流媒体/行业媒体",
+        "reliability": "中",
+        "first_report": false,
+        "note": "英文行业媒体与分析师汇编，内容与一手新闻稿一致；Oninvest转引Seeking Alpha、RBC、花旗、Barclays分析师评论；Prognyx为分析博客，观点独立但置信度低。",
+        "trace": "Business Wire新闻稿 → 行业媒体转载/解读"
+      },
+      {
+        "source": "东方财富研究中心、新浪财经、搜狐号等门户与自媒体",
+        "type": "门户/自媒体",
+        "reliability": "中",
+        "first_report": false,
+        "note": "提供A股/港股盘中表现、国内24家企业管线梳理与市场空间数据；不同媒体引用的市场空间口径存在差异（CAGR 19.35% vs 14.02%），引用时已并列标注。",
+        "trace": "券商研报 + 行情 → 门户汇编"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "node_id": "n_f345f18d3c31",
+      "event_label": "默克与Moderna公告INTerpath-005达临床项目扩展标准",
+      "timestamp_local": "2026-12-17T19:45:00+08:00",
+      "timestamp_utc": "2026-12-17T11:45:00+00:00",
+      "timestamp_sort": 1797507900.0,
+      "summary": "默克与Moderna联合公告：II期INTerpath-005试验达到支持临床项目扩展的标准。该试验评估intismeran autogene联合KEYTRUDA（帕博利珠单抗）用于根治性切除术后病理高危肌层浸润性尿路上皮癌（MIUC）的辅助治疗。方案预设一次不做正式统计检验的行政性期中分析，用于决定是否扩大临床项目；本次分析中联合疗法达到主要终点无病生存期（DFS）的预设期中疗效阈值，试验将继续至最终分析并按统计分析计划对DFS做正式检验。随机辅助队列210例1:1分组：intismeran 1mg每3周一次（最多9次）+帕博利珠单抗400mg每6周一次（最多9周期）对比安慰剂+帕博利珠单抗，治疗最长约1年。安全性特征与既往联合治疗研究一致，未发现新的安全性信号。INTerpath项目共9项II/III期试验，覆盖黑色素瘤、非小细胞肺癌、膀胱癌与肾细胞癌。",
+      "facts": {
+        "试验": [
+          {
+            "value": "INTerpath-005（I/II期多队列，NCT06305767）",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "随机辅助队列": [
+          {
+            "value": "210例，1:1随机",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "适应症": [
+          {
+            "value": "根治性切除术后病理高危肌层浸润性尿路上皮癌（MIUC）辅助治疗",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "期中分析性质": [
+          {
+            "value": "预设行政性期中分析，不做正式统计检验",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "主要终点": [
+          {
+            "value": "无病生存期（DFS）达到预设期中疗效阈值",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "给药方案": [
+          {
+            "value": "intismeran 1mg每3周一次（最多9次）+帕博利珠单抗400mg每6周一次（最多9周期）对比安慰剂+帕博利珠单抗，最长约1年",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "安全性": [
+          {
+            "value": "与既往联合治疗研究一致，无新安全性信号",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "疗效数据": [
+          {
+            "value": "未披露具体数值",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "临床项目": [
+          {
+            "value": "INTerpath共9项II/III期试验，覆盖黑色素瘤、NSCLC、膀胱癌、肾细胞癌",
+            "confidence": 0.9,
+            "source": "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/"
+          }
+        ],
+        "Moderna解读人": [
+          {
+            "value": "首席开发官 David Berman",
+            "confidence": 0.9,
+            "source": "https://www.modernatx.com/media-center/blogs/phase-2-intismeran-autogene-keytruda-urothelial-cancer"
+          }
+        ],
+        "Moderna前瞻表述": [
+          {
+            "value": "看好intismeran在突变负荷低于黑色素瘤的瘤种中的潜力",
+            "confidence": 0.9,
+            "source": "https://www.modernatx.com/media-center/blogs/phase-2-intismeran-autogene-keytruda-urothelial-cancer"
+          }
+        ],
+        "中期分析": [
+          {
+            "value": "预设行政性期中分析，不做正式统计检验",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261217A0EOA600"
+          }
+        ],
+        "Moderna盘前": [
+          {
+            "value": "一度大涨约40%",
+            "confidence": 0.9,
+            "source": "https://www.cls.cn/detail/2565310"
+          }
+        ],
+        "监管计划": [
+          {
+            "value": "拟据黑色素瘤III期结果提交监管审批申请",
+            "confidence": 0.9,
+            "source": "https://egs.stcn.com/news/detail/2374960.html"
+          }
+        ],
+        "默沙东盘前": [
+          {
+            "value": "一度涨超7%",
+            "confidence": 0.6,
+            "source": "https://www.nfnews.com/content/X3Rv7qJv3P.html"
+          }
+        ],
+        "INTerpath项目": [
+          {
+            "value": "9项II/III期试验，覆盖4个瘤种",
+            "confidence": 0.6,
+            "source": "https://www.nfnews.com/content/X3Rv7qJv3P.html"
+          }
+        ],
+        "Moderna收盘": [
+          {
+            "value": "242.05美元，涨9.61%",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261218A0D1FX00"
+          }
+        ],
+        "默沙东收盘": [
+          {
+            "value": "137.89美元，涨2.70%",
+            "confidence": 0.6,
+            "source": "https://jg-static.eeo.com.cn/article/info?id=4751ba971e9f445ed9fb375f499ec96e"
+          }
+        ],
+        "编码新抗原数": [
+          {
+            "value": "最多34种患者特异性新抗原",
+            "confidence": 0.6,
+            "source": "https://www.americanpharmaceuticalreview.com/1315-News/629945-Merck-Moderna-s-Intismeran-Clears-Phase-2-Interim-Bar-in-Muscle-Invasive-Urothelial-Cancer"
+          }
+        ],
+        "主要终点定义": [
+          {
+            "value": "随机至任何原因死亡或研究者评估的疾病复发",
+            "confidence": 0.6,
+            "source": "https://www.pharmexec.com/view/merck-moderna-interpath-005-trial-meets-expansion-criteria"
+          }
+        ],
+        "围手术期队列": [
+          {
+            "value": "intismeran+帕博利珠单抗+恩福妥单抗维多汀（单组）",
+            "confidence": 0.6,
+            "source": "https://www.pharmexec.com/view/merck-moderna-interpath-005-trial-meets-expansion-criteria"
+          }
+        ],
+        "INTerpath-011": [
+          {
+            "value": "intismeran+卡介苗 vs 卡介苗，高危非肌层浸润性膀胱癌，II期（NCT06833073）",
+            "confidence": 0.6,
+            "source": "https://pharmasource.global/content/news/cdmo-news/merck-and-moderna-advance-phase-2-trial-of-personalized-mrna-cancer-therapy-in-bladder-cancer"
+          }
+        ],
+        "未披露项": [
+          {
+            "value": "疗效与安全性数字、注册申报时间表",
+            "confidence": 0.3,
+            "source": "https://www.prognyx.com/blog/intismeran-plus-keytruda-clears-phase-2-bar-to-expand-into-bladder-cancer"
+          }
+        ],
+        "性质界定": [
+          {
+            "value": "相对内部门槛的继续决定，非审批、非披露结果",
+            "confidence": 0.3,
+            "source": "https://www.prognyx.com/blog/intismeran-plus-keytruda-clears-phase-2-bar-to-expand-into-bladder-cancer"
+          }
+        ],
+        "8月III期": [
+          {
+            "value": "INTerpath-001黑色素瘤III期成功，全球首个III期阳性mRNA肿瘤疗法",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261218A0CQ2500"
+          }
+        ],
+        "ESMO详细数据": [
+          {
+            "value": "IIB–IV期黑色素瘤复发或死亡风险降低42%（2026年10月）",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261218A0CQ2500"
+          }
+        ],
+        "Moderna年内涨幅": [
+          {
+            "value": "720.79%（截至12月17日收盘）",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261218A0C9CS00"
+          }
+        ],
+        "Moderna市值": [
+          {
+            "value": "979亿美元",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261218A0D1FX00"
+          }
+        ],
+        "年内涨幅": [
+          {
+            "value": "超720%",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261218A0D1FX00"
+          }
+        ],
+        "标准制备周期": [
+          {
+            "value": "约6至8周",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261218A0D1FX00"
+          }
+        ]
+      },
+      "conflict": false,
+      "confidence": 0.9,
+      "sources": [
+        "https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/",
+        "https://www.modernatx.com/media-center/blogs/phase-2-intismeran-autogene-keytruda-urothelial-cancer",
+        "https://news.qq.com/rain/a/20261217A0EOA600",
+        "https://www.cls.cn/detail/2565310",
+        "https://egs.stcn.com/news/detail/2374960.html",
+        "https://www.nfnews.com/content/X3Rv7qJv3P.html",
+        "https://jg-static.eeo.com.cn/article/info?id=4751ba971e9f445ed9fb375f499ec96e",
+        "https://www.americanpharmaceuticalreview.com/1315-News/629945-Merck-Moderna-s-Intismeran-Clears-Phase-2-Interim-Bar-in-Muscle-Invasive-Urothelial-Cancer",
+        "https://www.pharmexec.com/view/merck-moderna-interpath-005-trial-meets-expansion-criteria",
+        "https://pharmasource.global/content/news/cdmo-news/merck-and-moderna-advance-phase-2-trial-of-personalized-mrna-cancer-therapy-in-bladder-cancer",
+        "https://www.prognyx.com/blog/intismeran-plus-keytruda-clears-phase-2-bar-to-expand-into-bladder-cancer",
+        "https://news.qq.com/rain/a/20261218A0CQ2500",
+        "https://news.qq.com/rain/a/20261218A0C9CS00",
+        "https://news.qq.com/rain/a/20261218A0D1FX00"
+      ],
+      "article_count": 14
+    },
+    {
+      "node_id": "n_acf4dd9af2c7",
+      "event_label": "美股反应：Moderna盘前飙升、收涨9.61%",
+      "timestamp_local": "2026-12-17T21:00:00+08:00",
+      "timestamp_utc": "2026-12-17T13:00:00+00:00",
+      "timestamp_sort": 1797512400.0,
+      "summary": "新华财经北京12月17日电：Moderna盘前一度大涨40%，截至发稿涨幅收窄至28%。消息面上，默克与Moderna宣布II期INTerpath-005试验达到临床项目扩展标准，预设期中分析中联合疗法达到DFS主要终点的预设疗效门槛，试验将继续至最终分析并届时做正式统计检验；安全性与此前联合治疗研究一致。",
+      "facts": {
+        "Moderna盘前": [
+          {
+            "value": "一度大涨约40%",
+            "confidence": 0.9,
+            "source": "https://www.cnfin.com/gs-lb/detail/20261217/4510598_1.html"
+          }
+        ],
+        "Moderna收盘": [
+          {
+            "value": "242.05美元，涨9.61%",
+            "confidence": 0.6,
+            "source": "https://finance.eastmoney.com/a/202612183958737550.html"
+          }
+        ],
+        "Moderna盘中涨幅": [
+          {
+            "value": "一度飙涨27%",
+            "confidence": 0.6,
+            "source": "https://finance.eastmoney.com/a/202612183958737550.html"
+          }
+        ]
+      },
+      "conflict": false,
+      "confidence": 0.9,
+      "sources": [
+        "https://www.cnfin.com/gs-lb/detail/20261217/4510598_1.html",
+        "https://www.cls.cn/detail/2565565",
+        "https://en.oninvest.com/article/analysts-dampened-market-enthusiasm-following-news-of-the-success-of-moderna-s-cancer-vaccine",
+        "https://finance.eastmoney.com/a/202612183958737550.html"
+      ],
+      "article_count": 4
+    },
+    {
+      "node_id": "n_5a21f478d5bf",
+      "event_label": "券商与行业解读：跨瘤种验证与产业链映射",
+      "timestamp_local": "2026-12-17T22:40:00+08:00",
+      "timestamp_utc": "2026-12-17T14:40:00+00:00",
+      "timestamp_sort": 1797518400.0,
+      "summary": "财联社《电报解读》：默克与Moderna联合开发的个体化mRNA癌症疗法II期试验达到扩展标准，Moderna盘前暴涨超40%。解读摘要指出，分析师看好随着mRNA疫苗商业价值提升，产业链上游“卖水人”有望持续获益，并提及递送系统可用于多种mRNA类药物递送的相关标的。",
+      "facts": {
+        "机构视角": [
+          {
+            "value": "mRNA疫苗商业价值提升→产业链上游“卖水人”持续获益",
+            "confidence": 0.6,
+            "source": "https://www.cls.cn/detail/2565320"
+          }
+        ],
+        "行业分化": [
+          {
+            "value": "BioNTech BNT122（结直肠癌辅助II期）因生存数据不平衡终止；BNT113头颈癌后期PFS未达标",
+            "confidence": 0.6,
+            "source": "https://www.sohu.com/a/1116332208_120988576"
+          }
+        ],
+        "国内布局": [
+          {
+            "value": "20至30家企业，整体处于I至II期；瑞宏迪RGL-270处于II期",
+            "confidence": 0.6,
+            "source": "https://www.sohu.com/a/1116332208_120988576"
+          }
+        ],
+        "国盛证券": [
+          {
+            "value": "mRNA肿瘤疫苗完成从0到1跨越，国内20余家企业布局",
+            "confidence": 0.6,
+            "source": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-18/doc-inkepahu6144763.shtml"
+          }
+        ],
+        "招银国际": [
+          {
+            "value": "术后辅助治疗可能成为个性化癌症疫苗（PCV）主要应用场景",
+            "confidence": 0.6,
+            "source": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-18/doc-inkepahu6144763.shtml"
+          }
+        ],
+        "市场空间（MRFR口径）": [
+          {
+            "value": "2025年63.6亿美元→2035年236.3亿美元，CAGR约19.35%",
+            "confidence": 0.6,
+            "source": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-18/doc-inkepahu6144763.shtml"
+          }
+        ]
+      },
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.cls.cn/detail/2565320",
+        "https://www.sohu.com/a/1116332208_120988576",
+        "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-18/doc-inkepahu6144763.shtml"
+      ],
+      "article_count": 3
+    },
+    {
+      "node_id": "n_6f500522c6cf",
+      "event_label": "A股港股联动：mRNA概念股高开",
+      "timestamp_local": "2026-12-18T10:00:00+08:00",
+      "timestamp_utc": "2026-12-18T02:00:00+00:00",
+      "timestamp_sort": 1797559200.0,
+      "summary": "东方财富研究中心：12月17日默沙东与Moderna宣布intismeran联合K药在肌层浸润性膀胱癌II期试验中期分析取得积极结果，达到临床项目扩展标准；Moderna隔夜一度大涨超27%、收盘上涨9.61%。12月18日A股部分mRNA概念股逆势走强，近岸蛋白涨超6%、石药创新涨超2%、康希诺涨超1%；港股康方生物、云顶新耀、绿叶制药、石药集团均上涨。报道梳理国内24家企业mRNA癌症疫苗产品进展：石药集团SYS6026、立康生命LK101处于II期，云顶新耀EVM14/EVM16、康方生物AK154处于I期；并引述中信建投与Market Research Future市场空间数据。",
+      "facts": {
+        "近岸蛋白": [
+          {
+            "value": "涨超6%",
+            "confidence": 0.6,
+            "source": "https://finance.eastmoney.com/a/202612183959140014.html"
+          }
+        ],
+        "石药创新": [
+          {
+            "value": "涨超2%",
+            "confidence": 0.6,
+            "source": "https://finance.eastmoney.com/a/202612183959140014.html"
+          }
+        ],
+        "康希诺": [
+          {
+            "value": "涨超1%",
+            "confidence": 0.6,
+            "source": "https://finance.eastmoney.com/a/202612183959140014.html"
+          }
+        ],
+        "国内布局企业数（东财口径）": [
+          {
+            "value": "24家",
+            "confidence": 0.6,
+            "source": "https://finance.eastmoney.com/a/202612183959140014.html"
+          }
+        ],
+        "恒生生物科技指数": [
+          {
+            "value": "盘中涨2.3%",
+            "confidence": 0.6,
+            "source": "https://news.qq.com/rain/a/20261218A08RH300"
+          }
+        ],
+        "中证香港创新药指数": [
+          {
+            "value": "盘中涨2.43%",
+            "confidence": 0.6,
+            "source": "https://news.qq.com/rain/a/20261218A08RH300"
+          }
+        ]
+      },
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://finance.eastmoney.com/a/202612183959140014.html",
+        "https://news.qq.com/rain/a/20261218A08RH300"
+      ],
+      "article_count": 2
+    }
+  ],
+  "updated_at": "2026-12-18T20:17:29.032043+08:00",
+  "last_stats": {
+    "node_count": 4,
+    "conflict_nodes": 0,
+    "article_count": 23
+  }
+}
