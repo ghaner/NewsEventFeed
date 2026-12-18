@@ -14,6 +14,13 @@
       "conflict_nodes": 0,
       "article_count": 31,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-18T20:23:44.454328+08:00",
+      "node_count": 15,
+      "conflict_nodes": 0,
+      "article_count": 31,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -415,7 +422,7 @@
     {
       "node_id": "n_f345f18d3c31",
       "event_label": "默克与Moderna公告INTerpath-005达临床项目扩展标准",
-      "timestamp_local": "2026-12-17T06:45:00-05:00",
+      "timestamp_local": "2026-12-17T19:45:00+08:00",
       "timestamp_utc": "2026-12-17T11:45:00+00:00",
       "timestamp_sort": 1797507900.0,
       "summary": "默克与Moderna联合公告：II期INTerpath-005试验达到支持临床项目扩展的标准。该试验评估intismeran autogene联合KEYTRUDA（帕博利珠单抗）用于根治性切除术后病理高危肌层浸润性尿路上皮癌（MIUC）的辅助治疗。方案预设一次不做正式统计检验的行政性期中分析，用于决定是否扩大临床项目；本次分析中联合疗法达到主要终点无病生存期（DFS）的预设期中疗效阈值，试验将继续至最终分析并按统计分析计划对DFS做正式检验。随机辅助队列210例1:1分组：intismeran 1mg每3周一次（最多9次）+帕博利珠单抗400mg每6周一次（最多9周期）对比安慰剂+帕博利珠单抗，治疗最长约1年。安全性特征与既往联合治疗研究一致，未发现新的安全性信号。INTerpath项目共9项II/III期试验，覆盖黑色素瘤、非小细胞肺癌、膀胱癌与肾细胞癌。",
@@ -930,7 +937,7 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-18T20:22:27.422644+08:00",
+  "updated_at": "2026-12-18T20:23:44.454328+08:00",
   "last_stats": {
     "node_count": 15,
     "conflict_nodes": 0,
