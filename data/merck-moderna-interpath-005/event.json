@@ -7,6 +7,13 @@
       "node_count": 4,
       "conflict_nodes": 0,
       "article_count": 23
+    },
+    {
+      "updated_at": "2026-12-18T20:22:27.422644+08:00",
+      "node_count": 15,
+      "conflict_nodes": 0,
+      "article_count": 31,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -391,9 +398,24 @@
   },
   "timeline": [
     {
+      "node_id": "n_81d4211bfb36",
+      "event_label": "mrna肿瘤疫苗跨癌种拓展提速国内产业链加速卡位",
+      "timestamp_local": "2026-12-17T15:43:20+08:00",
+      "timestamp_utc": "2026-12-17T07:43:20+00:00",
+      "timestamp_sort": 1797493400.0,
+      "summary": "mRNA肿瘤疫苗跨癌种拓展提速，国内产业链加速卡位 文轩新闻",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.wenxuan.news/qiyezixun/26219.html"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_f345f18d3c31",
       "event_label": "默克与Moderna公告INTerpath-005达临床项目扩展标准",
-      "timestamp_local": "2026-12-17T19:45:00+08:00",
+      "timestamp_local": "2026-12-17T06:45:00-05:00",
       "timestamp_utc": "2026-12-17T11:45:00+00:00",
       "timestamp_sort": 1797507900.0,
       "summary": "默克与Moderna联合公告：II期INTerpath-005试验达到支持临床项目扩展的标准。该试验评估intismeran autogene联合KEYTRUDA（帕博利珠单抗）用于根治性切除术后病理高危肌层浸润性尿路上皮癌（MIUC）的辅助治疗。方案预设一次不做正式统计检验的行政性期中分析，用于决定是否扩大临床项目；本次分析中联合疗法达到主要终点无病生存期（DFS）的预设期中疗效阈值，试验将继续至最终分析并按统计分析计划对DFS做正式检验。随机辅助队列210例1:1分组：intismeran 1mg每3周一次（最多9次）+帕博利珠单抗400mg每6周一次（最多9周期）对比安慰剂+帕博利珠单抗，治疗最长约1年。安全性特征与既往联合治疗研究一致，未发现新的安全性信号。INTerpath项目共9项II/III期试验，覆盖黑色素瘤、非小细胞肺癌、膀胱癌与肾细胞癌。",
@@ -489,13 +511,6 @@
             "source": "https://www.cls.cn/detail/2565310"
           }
         ],
-        "监管计划": [
-          {
-            "value": "拟据黑色素瘤III期结果提交监管审批申请",
-            "confidence": 0.9,
-            "source": "https://egs.stcn.com/news/detail/2374960.html"
-          }
-        ],
         "默沙东盘前": [
           {
             "value": "一度涨超7%",
@@ -508,20 +523,6 @@
             "value": "9项II/III期试验，覆盖4个瘤种",
             "confidence": 0.6,
             "source": "https://www.nfnews.com/content/X3Rv7qJv3P.html"
-          }
-        ],
-        "Moderna收盘": [
-          {
-            "value": "242.05美元，涨9.61%",
-            "confidence": 0.9,
-            "source": "https://news.qq.com/rain/a/20261218A0D1FX00"
-          }
-        ],
-        "默沙东收盘": [
-          {
-            "value": "137.89美元，涨2.70%",
-            "confidence": 0.6,
-            "source": "https://jg-static.eeo.com.cn/article/info?id=4751ba971e9f445ed9fb375f499ec96e"
           }
         ],
         "编码新抗原数": [
@@ -566,25 +567,18 @@
             "source": "https://www.prognyx.com/blog/intismeran-plus-keytruda-clears-phase-2-bar-to-expand-into-bladder-cancer"
           }
         ],
-        "8月III期": [
-          {
-            "value": "INTerpath-001黑色素瘤III期成功，全球首个III期阳性mRNA肿瘤疗法",
-            "confidence": 0.9,
-            "source": "https://news.qq.com/rain/a/20261218A0CQ2500"
-          }
-        ],
-        "ESMO详细数据": [
-          {
-            "value": "IIB–IV期黑色素瘤复发或死亡风险降低42%（2026年10月）",
-            "confidence": 0.9,
-            "source": "https://news.qq.com/rain/a/20261218A0CQ2500"
-          }
-        ],
         "Moderna年内涨幅": [
           {
             "value": "720.79%（截至12月17日收盘）",
             "confidence": 0.9,
             "source": "https://news.qq.com/rain/a/20261218A0C9CS00"
+          }
+        ],
+        "Moderna收盘": [
+          {
+            "value": "242.05美元，涨9.61%",
+            "confidence": 0.9,
+            "source": "https://news.qq.com/rain/a/20261218A0D1FX00"
           }
         ],
         "Moderna市值": [
@@ -616,18 +610,45 @@
         "https://www.modernatx.com/media-center/blogs/phase-2-intismeran-autogene-keytruda-urothelial-cancer",
         "https://news.qq.com/rain/a/20261217A0EOA600",
         "https://www.cls.cn/detail/2565310",
-        "https://egs.stcn.com/news/detail/2374960.html",
         "https://www.nfnews.com/content/X3Rv7qJv3P.html",
-        "https://jg-static.eeo.com.cn/article/info?id=4751ba971e9f445ed9fb375f499ec96e",
         "https://www.americanpharmaceuticalreview.com/1315-News/629945-Merck-Moderna-s-Intismeran-Clears-Phase-2-Interim-Bar-in-Muscle-Invasive-Urothelial-Cancer",
         "https://www.pharmexec.com/view/merck-moderna-interpath-005-trial-meets-expansion-criteria",
         "https://pharmasource.global/content/news/cdmo-news/merck-and-moderna-advance-phase-2-trial-of-personalized-mrna-cancer-therapy-in-bladder-cancer",
         "https://www.prognyx.com/blog/intismeran-plus-keytruda-clears-phase-2-bar-to-expand-into-bladder-cancer",
-        "https://news.qq.com/rain/a/20261218A0CQ2500",
         "https://news.qq.com/rain/a/20261218A0C9CS00",
         "https://news.qq.com/rain/a/20261218A0D1FX00"
       ],
-      "article_count": 14
+      "article_count": 11
+    },
+    {
+      "node_id": "n_cd3b852fb8f8",
+      "event_label": "美股异动丨moderna盘前飙升40默沙东涨超7",
+      "timestamp_local": "2026-12-17T20:05:03+08:00",
+      "timestamp_utc": "2026-12-17T12:05:03+00:00",
+      "timestamp_sort": 1797509103.0,
+      "summary": "美股异动丨Moderna盘前飙升40% 默沙东涨超7% TradingView",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://es.tradingview.com/news/gelonghui:7d6c3b647e3f9:0/"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_174e9bb92ac6",
+      "event_label": "moderna扩大ii期interpath005试验mrna能否收复ma50",
+      "timestamp_local": "2026-12-17T20:21:45+08:00",
+      "timestamp_utc": "2026-12-17T12:21:45+00:00",
+      "timestamp_sort": 1797510105.0,
+      "summary": "Moderna扩大II期INTerpath-005试验：MRNA能否收复MA-50？ Traders Union",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://tradersunion.com/zh/news/companies/show/4748393-moderna-stock-rises-1percent-to/"
+      ],
+      "article_count": 1
     },
     {
       "node_id": "n_acf4dd9af2c7",
@@ -668,6 +689,21 @@
         "https://finance.eastmoney.com/a/202612183958737550.html"
       ],
       "article_count": 4
+    },
+    {
+      "node_id": "n_1114550e8c1f",
+      "event_label": "利好突袭刚刚暴涨40",
+      "timestamp_local": "2026-12-17T21:34:21+08:00",
+      "timestamp_utc": "2026-12-17T13:34:21+00:00",
+      "timestamp_sort": 1797514461.0,
+      "summary": "利好突袭！刚刚，暴涨40%！ 证券之星",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "http://stock.stockstar.com/IG2026121700038095.shtml"
+      ],
+      "article_count": 1
     },
     {
       "node_id": "n_5a21f478d5bf",
@@ -730,6 +766,66 @@
       "article_count": 3
     },
     {
+      "node_id": "n_2eab95215568",
+      "event_label": "moderna再传个性化癌症疫苗好消息膀胱癌患者ii期试验超预期股价应声大涨",
+      "timestamp_local": "2026-12-17T23:22:38+08:00",
+      "timestamp_utc": "2026-12-17T15:22:38+00:00",
+      "timestamp_sort": 1797520958.0,
+      "summary": "Moderna再传个性化癌症疫苗好消息，膀胱癌患者II期试验超预期，股价应声大涨 麻省理工科技评论",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.mittrchina.com/news/detail/17402"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_fe2d6687f616",
+      "event_label": "新浪网·",
+      "timestamp_local": "2026-12-18T00:01:00+08:00",
+      "timestamp_utc": "2026-12-17T16:01:00+00:00",
+      "timestamp_sort": 1797523260.0,
+      "summary": "新浪网· 手机新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.sina.cn/news/detail/5377264788178106.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_b396ae29cbdb",
+      "event_label": "癌症疫苗再现突破跨癌种治疗迎来曙光moderna股价大涨",
+      "timestamp_local": "2026-12-18T00:18:00+08:00",
+      "timestamp_utc": "2026-12-17T16:18:00+00:00",
+      "timestamp_sort": 1797524280.0,
+      "summary": "癌症疫苗再现突破，跨癌种治疗迎来曙光，Moderna股价大涨 Sohu",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.sohu.com/a/1116303291_114986?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_782d07af8748",
+      "event_label": "港股异动剂泰科技p07666早盘涨超8莫德纳v940实现跨癌种验证mrna肿瘤疫苗走向平台型技术证券之星",
+      "timestamp_local": "2026-12-18T09:41:32+08:00",
+      "timestamp_utc": "2026-12-18T01:41:32+00:00",
+      "timestamp_sort": 1797558092.0,
+      "summary": "港股异动 | 剂泰科技-P(07666)早盘涨超8% 莫德纳V940实现跨癌种验证 mRNA肿瘤疫苗走向“平台型技术”-证券之星 证券之星",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://hk.stockstar.com/IG2026121800009986.shtml"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_6f500522c6cf",
       "event_label": "A股港股联动：mRNA概念股高开",
       "timestamp_local": "2026-12-18T10:00:00+08:00",
@@ -787,12 +883,58 @@
         "https://news.qq.com/rain/a/20261218A08RH300"
       ],
       "article_count": 2
+    },
+    {
+      "node_id": "n_a87a883b0c1e",
+      "event_label": "人类抗癌新武器mrna癌症疫苗跨出黑色素瘤moderna盘前暴涨40",
+      "timestamp_local": "2026-12-18T12:16:00+08:00",
+      "timestamp_utc": "2026-12-18T04:16:00+00:00",
+      "timestamp_sort": 1797567360.0,
+      "summary": "人类抗癌新武器！mRNA癌症疫苗跨出黑色素瘤，Moderna盘前暴涨40% 21财经",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://m.21jingji.com/article/20261218/herald/302b9bfc83f936265852c8c4411b17ec.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_826c849de0dc",
+      "event_label": "年内大涨72079肿瘤疫苗龙头moderna膀胱癌ⅱ期试验尚未结束股市为何抢单httpswwwmrjjxwcom",
+      "timestamp_local": "2026-12-18T15:13:14+08:00",
+      "timestamp_utc": "2026-12-18T07:13:14+00:00",
+      "timestamp_sort": 1797577994.0,
+      "summary": "年内大涨720.79%！“肿瘤疫苗”龙头Moderna膀胱癌Ⅱ期试验尚未结束，股市为何“抢单” https://www.mrjjxw.com/",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.mrjjxw.com/articles/2026-12-18/4681774.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_a2ef37a7c238",
+      "event_label": "肿瘤疫苗攻克又一癌症历史性突破引爆市场行情",
+      "timestamp_local": "2026-12-18T15:51:01+08:00",
+      "timestamp_utc": "2026-12-18T07:51:01+00:00",
+      "timestamp_sort": 1797580261.0,
+      "summary": "肿瘤疫苗攻克又一癌症，历史性突破引爆市场行情 界面新闻",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.jiemian.com/article/15463016.html"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-18T20:17:29.032043+08:00",
+  "updated_at": "2026-12-18T20:22:27.422644+08:00",
   "last_stats": {
-    "node_count": 4,
+    "node_count": 15,
     "conflict_nodes": 0,
-    "article_count": 23
-  }
+    "article_count": 31
+  },
+  "articles_fingerprint": "71bd2b999a6f8a29"
 }
