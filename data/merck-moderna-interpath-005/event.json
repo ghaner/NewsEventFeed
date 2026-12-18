@@ -21,6 +21,13 @@
       "conflict_nodes": 0,
       "article_count": 31,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-19T02:00:55.338222+08:00",
+      "node_count": 15,
+      "conflict_nodes": 0,
+      "article_count": 31,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -405,21 +412,6 @@
   },
   "timeline": [
     {
-      "node_id": "n_81d4211bfb36",
-      "event_label": "mrna肿瘤疫苗跨癌种拓展提速国内产业链加速卡位",
-      "timestamp_local": "2026-12-17T15:43:20+08:00",
-      "timestamp_utc": "2026-12-17T07:43:20+00:00",
-      "timestamp_sort": 1797493400.0,
-      "summary": "mRNA肿瘤疫苗跨癌种拓展提速，国内产业链加速卡位 文轩新闻",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://www.wenxuan.news/qiyezixun/26219.html"
-      ],
-      "article_count": 1
-    },
-    {
       "node_id": "n_f345f18d3c31",
       "event_label": "默克与Moderna公告INTerpath-005达临床项目扩展标准",
       "timestamp_local": "2026-12-17T19:45:00+08:00",
@@ -798,7 +790,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://www.sina.cn/news/detail/5377264788178106.html"
+        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OaFF4OG14NkYzU1JMTEhBNlNMbV8tdVlHUURYX1FCbTF2T0ExWmVyUDJrZlp5UVVFbkdUZzNTZDltM29Gc2hybmdxcGQ1VHJpeDV0SWpXS2doeENndlJGT1Qwcw?oc=5"
       ],
       "article_count": 1
     },
@@ -935,13 +927,28 @@
         "https://www.jiemian.com/article/15463016.html"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_81d4211bfb36",
+      "event_label": "mrna肿瘤疫苗跨癌种拓展提速国内产业链加速卡位",
+      "timestamp_local": "2026-12-18T20:37:26+08:00",
+      "timestamp_utc": "2026-12-18T12:37:26+00:00",
+      "timestamp_sort": 1797597446.0,
+      "summary": "mRNA肿瘤疫苗跨癌种拓展提速，国内产业链加速卡位 文轩新闻",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWUk9TNHhCWlF4WjlfQWhYOGxtRDZsMlA1RnlYM3VaQUpDNVFGNENIdWRzNjBUTk0xSHozS2YyaUYycURJRlU1eW4za2lYUWQyX3FjRTRsRy0?oc=5"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-18T20:23:44.454328+08:00",
+  "updated_at": "2026-12-19T02:00:55.338222+08:00",
   "last_stats": {
     "node_count": 15,
     "conflict_nodes": 0,
     "article_count": 31
   },
-  "articles_fingerprint": "71bd2b999a6f8a29"
+  "articles_fingerprint": "13ea5d5d01c504ff"
 }
