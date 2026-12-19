@@ -42,6 +42,13 @@
       "conflict_nodes": 0,
       "article_count": 34,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-20T05:57:56.221670+08:00",
+      "node_count": 20,
+      "conflict_nodes": 0,
+      "article_count": 35,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -920,6 +927,21 @@
       "article_count": 1
     },
     {
+      "node_id": "n_4366d98ae3c7",
+      "event_label": "癌症治疗再传好消息新疗法达到支持临床项目扩展的标准",
+      "timestamp_local": "2026-12-18T12:18:00+08:00",
+      "timestamp_utc": "2026-12-18T04:18:00+00:00",
+      "timestamp_sort": 1797567480.0,
+      "summary": "癌症治疗再传好消息，新疗法达到“支持临床项目扩展的标准” 凤凰网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://feng.ifeng.com/c/8yxFTYcGw6T"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_826c849de0dc",
       "event_label": "年内大涨72079肿瘤疫苗龙头moderna膀胱癌ⅱ期试验尚未结束股市为何抢单httpswwwmrjjxwcom",
       "timestamp_local": "2026-12-18T15:13:14+08:00",
@@ -1010,11 +1032,11 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-19T09:57:25.864007+08:00",
+  "updated_at": "2026-12-20T05:57:56.221670+08:00",
   "last_stats": {
-    "node_count": 19,
+    "node_count": 20,
     "conflict_nodes": 0,
-    "article_count": 34
+    "article_count": 35
   },
-  "articles_fingerprint": "a806a9aa255ad116"
+  "articles_fingerprint": "b48a0c6f5be0c587"
 }
