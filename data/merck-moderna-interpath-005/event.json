@@ -49,6 +49,13 @@
       "conflict_nodes": 0,
       "article_count": 35,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-20T19:58:47.029389+08:00",
+      "node_count": 21,
+      "conflict_nodes": 0,
+      "article_count": 36,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1017,6 +1024,21 @@
       "article_count": 1
     },
     {
+      "node_id": "n_3d42d67c13ca",
+      "event_label": "mrna癌症疫苗膀胱癌试验达标莫德纳盘前一度暴涨近40",
+      "timestamp_local": "2026-12-18T23:39:23+08:00",
+      "timestamp_utc": "2026-12-18T15:39:23+00:00",
+      "timestamp_sort": 1797608363.0,
+      "summary": "mRNA癌症疫苗膀胱癌试验达标，莫德纳盘前一度暴涨近40% 腾讯新闻",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://news.qq.com/rain/a/20261218A0IHDO00"
+      ],
+      "article_count": 1
+    },
+    {
       "node_id": "n_85abe9766602",
       "event_label": "moderna联手默沙东膀胱癌研究取得进展",
       "timestamp_local": "2026-12-19T07:20:00+08:00",
@@ -1032,11 +1054,11 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-20T05:57:56.221670+08:00",
+  "updated_at": "2026-12-20T19:58:47.029389+08:00",
   "last_stats": {
-    "node_count": 20,
+    "node_count": 21,
     "conflict_nodes": 0,
-    "article_count": 35
+    "article_count": 36
   },
-  "articles_fingerprint": "b48a0c6f5be0c587"
+  "articles_fingerprint": "1410b9f0e3519de2"
 }
