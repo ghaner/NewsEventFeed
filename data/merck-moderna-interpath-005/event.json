@@ -56,6 +56,13 @@
       "conflict_nodes": 0,
       "article_count": 36,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-21T01:12:00.586684+08:00",
+      "node_count": 21,
+      "conflict_nodes": 0,
+      "article_count": 36,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -830,17 +837,17 @@
       "article_count": 1
     },
     {
-      "node_id": "n_e8461d18084b",
-      "event_label": "港股异动剂泰科技p07666早盘涨超8莫德纳v940实现跨癌种验证mrna肿瘤疫苗走向平台型技术",
+      "node_id": "n_782d07af8748",
+      "event_label": "港股异动剂泰科技p07666早盘涨超8莫德纳v940实现跨癌种验证mrna肿瘤疫苗走向平台型技术证券之星",
       "timestamp_local": "2026-12-18T09:41:32+08:00",
       "timestamp_utc": "2026-12-18T01:41:32+00:00",
       "timestamp_sort": 1797558092.0,
-      "summary": "港股异动| 剂泰科技-P(07666)早盘涨超8% 莫德纳V940实现跨癌种验证mRNA肿瘤疫苗走向“平台型技术” 凤凰网",
+      "summary": "港股异动 | 剂泰科技-P(07666)早盘涨超8% 莫德纳V940实现跨癌种验证 mRNA肿瘤疫苗走向“平台型技术”-证券之星 证券之星",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://feng.ifeng.com/c/8yx0d2cye3A"
+        "https://hk.stockstar.com/IG2026121800009986.shtml"
       ],
       "article_count": 1
     },
@@ -1054,11 +1061,11 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-20T19:58:47.029389+08:00",
+  "updated_at": "2026-12-21T01:12:00.586684+08:00",
   "last_stats": {
     "node_count": 21,
     "conflict_nodes": 0,
     "article_count": 36
   },
-  "articles_fingerprint": "1410b9f0e3519de2"
+  "articles_fingerprint": "609a392ce315240e"
 }
