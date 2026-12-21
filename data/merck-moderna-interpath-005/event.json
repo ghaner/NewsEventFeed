@@ -63,6 +63,13 @@
       "conflict_nodes": 0,
       "article_count": 36,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-22T02:47:40.986600+08:00",
+      "node_count": 22,
+      "conflict_nodes": 0,
+      "article_count": 37,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -807,21 +814,6 @@
       "article_count": 1
     },
     {
-      "node_id": "n_fe2d6687f616",
-      "event_label": "新浪网·",
-      "timestamp_local": "2026-12-18T00:01:00+08:00",
-      "timestamp_utc": "2026-12-17T16:01:00+00:00",
-      "timestamp_sort": 1797523260.0,
-      "summary": "新浪网· 手机新浪网",
-      "facts": {},
-      "conflict": false,
-      "confidence": 0.6,
-      "sources": [
-        "https://www.sina.cn/news/detail/5377264788178106.html"
-      ],
-      "article_count": 1
-    },
-    {
       "node_id": "n_b396ae29cbdb",
       "event_label": "癌症疫苗再现突破跨癌种治疗迎来曙光moderna股价大涨",
       "timestamp_local": "2026-12-18T00:18:00+08:00",
@@ -1059,13 +1051,43 @@
         "https://m.sohu.com/a/1116885181_120088173?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_fe2d6687f616",
+      "event_label": "新浪网·",
+      "timestamp_local": "2026-12-21T10:00:00+08:00",
+      "timestamp_utc": "2026-12-21T02:00:00+00:00",
+      "timestamp_sort": 1797818400.0,
+      "summary": "新浪网· 手机新浪网",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.sina.cn/news/detail/5378502557436759.html"
+      ],
+      "article_count": 1
+    },
+    {
+      "node_id": "n_2b82117c4504",
+      "event_label": "医药生物周观点intismeranii期interpath005试验达扩展标准国产mrna疫苗加速全球临床",
+      "timestamp_local": "2026-12-21T19:36:25+08:00",
+      "timestamp_utc": "2026-12-21T11:36:25+00:00",
+      "timestamp_sort": 1797852985.0,
+      "summary": "医药生物周观点：Intismeran II期INTerpath-005试验达扩展标准，国产mRNA疫苗加速全球临床 Moomoo",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://www.moomoo.com/hans/news/post/1008176111"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-21T01:12:00.586684+08:00",
+  "updated_at": "2026-12-22T02:47:40.986600+08:00",
   "last_stats": {
-    "node_count": 21,
+    "node_count": 22,
     "conflict_nodes": 0,
-    "article_count": 36
+    "article_count": 37
   },
-  "articles_fingerprint": "609a392ce315240e"
+  "articles_fingerprint": "924ce552531a5ed8"
 }
