@@ -70,6 +70,13 @@
       "conflict_nodes": 0,
       "article_count": 37,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-22T09:16:07.262688+08:00",
+      "node_count": 22,
+      "conflict_nodes": 0,
+      "article_count": 37,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1070,24 +1077,24 @@
     {
       "node_id": "n_2b82117c4504",
       "event_label": "医药生物周观点intismeranii期interpath005试验达扩展标准国产mrna疫苗加速全球临床",
-      "timestamp_local": "2026-12-21T19:36:25+08:00",
-      "timestamp_utc": "2026-12-21T11:36:25+00:00",
-      "timestamp_sort": 1797852985.0,
-      "summary": "医药生物周观点：Intismeran II期INTerpath-005试验达扩展标准，国产mRNA疫苗加速全球临床 Moomoo",
+      "timestamp_local": "2026-12-22T09:07:17+08:00",
+      "timestamp_utc": "2026-12-22T01:07:17+00:00",
+      "timestamp_sort": 1797901637.0,
+      "summary": "医药生物周观点：Intismeran II期INTerpath-005试验达扩展标准，国产mRNA疫苗加速全球临床 ByDrug",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://www.moomoo.com/hans/news/post/1008176111"
+        "https://bydrug.pharmcube.com/report/detail/3a6dba03991a40ca9c4e0376df455bd7"
       ],
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-22T02:47:40.986600+08:00",
+  "updated_at": "2026-12-22T09:16:07.262688+08:00",
   "last_stats": {
     "node_count": 22,
     "conflict_nodes": 0,
     "article_count": 37
   },
-  "articles_fingerprint": "924ce552531a5ed8"
+  "articles_fingerprint": "a96084df2b1390fd"
 }
