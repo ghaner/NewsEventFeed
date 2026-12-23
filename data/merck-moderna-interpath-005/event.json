@@ -84,6 +84,13 @@
       "conflict_nodes": 0,
       "article_count": 38,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-23T10:02:33.772467+08:00",
+      "node_count": 24,
+      "conflict_nodes": 0,
+      "article_count": 39,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1084,15 +1091,15 @@
     {
       "node_id": "n_2b82117c4504",
       "event_label": "医药生物周观点intismeranii期interpath005试验达扩展标准国产mrna疫苗加速全球临床",
-      "timestamp_local": "2026-12-22T10:26:28+08:00",
-      "timestamp_utc": "2026-12-22T02:26:28+00:00",
-      "timestamp_sort": 1797906388.0,
-      "summary": "医药生物周观点：Intismeran II期INTerpath-005试验达扩展标准，国产mRNA疫苗加速全球临床 ByDrug",
+      "timestamp_local": "2026-12-21T19:36:25+08:00",
+      "timestamp_utc": "2026-12-21T11:36:25+00:00",
+      "timestamp_sort": 1797852985.0,
+      "summary": "医药生物周观点：Intismeran II期INTerpath-005试验达扩展标准，国产mRNA疫苗加速全球临床 Moomoo",
       "facts": {},
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://bydrug.pharmcube.com/report/detail/3a6dba03991a40ca9c4e0376df455bd7"
+        "https://www.moomoo.com/hans/news/post/1008176111"
       ],
       "article_count": 1
     },
@@ -1110,13 +1117,28 @@
         "https://m.sohu.com/a/1118345779_122014422?scm\\\\u003d10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       ],
       "article_count": 1
+    },
+    {
+      "node_id": "n_56bc0f36090e",
+      "event_label": "里程碑moderna个体化mrna肿瘤疫苗获fda授予优先审评",
+      "timestamp_local": "2026-12-22T22:32:00+08:00",
+      "timestamp_utc": "2026-12-22T14:32:00+00:00",
+      "timestamp_sort": 1797949920.0,
+      "summary": "里程碑！Moderna个体化mRNA肿瘤疫苗获FDA授予优先审评 ByDrug",
+      "facts": {},
+      "conflict": false,
+      "confidence": 0.6,
+      "sources": [
+        "https://bydrug.pharmcube.com/news/detail/02a26eadbfff7fdd098ad3444130645f"
+      ],
+      "article_count": 1
     }
   ],
-  "updated_at": "2026-12-23T00:35:13.345088+08:00",
+  "updated_at": "2026-12-23T10:02:33.772467+08:00",
   "last_stats": {
-    "node_count": 23,
+    "node_count": 24,
     "conflict_nodes": 0,
-    "article_count": 38
+    "article_count": 39
   },
-  "articles_fingerprint": "33ff0265840805d8"
+  "articles_fingerprint": "f5722df4732e554a"
 }
