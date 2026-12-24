@@ -105,6 +105,13 @@
       "conflict_nodes": 0,
       "article_count": 39,
       "source": "github-actions"
+    },
+    {
+      "updated_at": "2026-12-24T19:17:47.231534+08:00",
+      "node_count": 24,
+      "conflict_nodes": 0,
+      "article_count": 39,
+      "source": "github-actions"
     }
   ],
   "meta": {
@@ -1113,7 +1120,7 @@
       "conflict": false,
       "confidence": 0.6,
       "sources": [
-        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb2R4MWl1eWlSWGlDNmZXM0pad2gxd0JKYm5VdGlQNDR1LTJUMFlDU0JvekVLVW5CbnB2Zk5QNlJfemtzbEVSaFRuX0g5bENEeDdETlZyR3FUYkZJR05JTUR1el9SZjQzQ2h0NlZ4NGxzcWZVQnEyNG8xalJiUnVncQ?oc=5"
+        "https://bydrug.pharmcube.com/report/detail/3a6dba03991a40ca9c4e0376df455bd7"
       ],
       "article_count": 1
     },
@@ -1148,11 +1155,11 @@
       "article_count": 1
     }
   ],
-  "updated_at": "2026-12-24T11:05:14.422263+08:00",
+  "updated_at": "2026-12-24T19:17:47.231534+08:00",
   "last_stats": {
     "node_count": 24,
     "conflict_nodes": 0,
     "article_count": 39
   },
-  "articles_fingerprint": "21da3917a65af435"
+  "articles_fingerprint": "1d554458fe9e5218"
 }
